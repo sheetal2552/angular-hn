@@ -9,8 +9,10 @@ module.exports = {
   root: 'dist',
   stripPrefix: 'dist/',
   navigateFallback: '/index.html',
-  runtimeCaching: [{
-    urlPattern: /node-hnapi\.herokuapp\.com/,
-    handler: 'networkFirst'
-  }]
+  runtimeCaching: [
+    {
+      urlPattern: /^https:\/\/node-hnapi.herokuapp.com\/.*/,
+      handler: 'networkFirst'
+    }
+  ]
 };
